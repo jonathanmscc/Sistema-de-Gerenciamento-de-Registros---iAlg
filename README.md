@@ -48,6 +48,6 @@ Possíveis Melhorias:
 - Integração com banco de dados
 
 Autores:
-Jonathan Martins Cabral
-Gabriel Henrique Balbino de Souza
+Jonathan Martins Cabral | 
+Gabriel Henrique Balbino de Souza | 
 Thales Maia Mendonça Negrão
